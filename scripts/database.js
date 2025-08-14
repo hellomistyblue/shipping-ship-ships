@@ -15,7 +15,61 @@ const database = {
         { id: 4, name: "Seabreeze", dock_id: 4 }
 
     ],
+
+    cargoShips: [
+        {
+            id: 1,
+            name: "Esso Atlantic",
+            hauler_id: 3
+        },
+        {
+            id: 2,
+            name: "Proirial",
+            hauler_id: 1
+        },
+        {
+            id: 3,
+            name: "Polaris Royal",
+            hauler_id: 4
+        },
+        {
+            id: 4,
+            name: "Rivoli",
+            hauler_id: 2
+        },
+        {
+            id: 5,
+            name: "Champs Élysée",
+            hauler_id: 1
+        },
+        {
+            id: 6,
+            name: "Ever Ace",
+            hauler_id: 3
+        },
+        {
+            id: 7,
+            name: "Nissei Maru",
+            hauler_id: 4
+        },
+        {
+            id: 8,
+            name: "MSC Gülsün",
+            hauler_id: 2
+        },
+        {
+            id: 9,
+            name: "HMM Rotterdam",
+            hauler_id: 1
+        },
+        {
+            id: 10,
+            name: "CMA CGM Trocadero",
+            hauler_id: 3
+        }
+    ]
 }
+
 
 
 
@@ -28,3 +82,8 @@ export const getHaulingShips = () => {
     return structuredClone(database.haulers)
 
     }
+
+    export const getCargoShips = () => {
+    // You write the code for copying the array and returning it
+    return structuredClone(database.cargoShips)
+}

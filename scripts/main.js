@@ -1,6 +1,6 @@
 import { DockList } from "./dock.js"
 import { HaulerList } from "./hauler.js"
-// import { Assignments } from "./Assignments.js"
+import { cargoShipsList } from "./cargoShips.js"
 // import { RegisteredPets } from "./RegisteredPets.js"
 
 
@@ -16,6 +16,10 @@ const applicationHTML = `
     <section class="detail--column list details__haulers">
         <h2>Haulers</h2>
         ${HaulerList()}
+    </section>
+        <section class="detail--column list details__cargoShips">
+        <h2>Cargo Ships</h2>
+        ${cargoShipsList()}
     </section>
 </article>
 `
